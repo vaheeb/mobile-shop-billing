@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter pub:*)",
+      "Bash(curl -s -H \"X-API-Key: VBX_F1N_2026_s3cR3t_K3y_X9m2Q\" \"https://bisque-raven-506993.hostingersite.com/setup.php\")",
+      "Bash(keytool -genkey -v -keystore \"D:\\\\Vybix\\\\money Management\\\\android\\\\app\\\\release-keystore.jks\" -keyalg RSA -keysize 2048 -validity 10000 -alias release -storepass VybixRelease2026 -keypass VybixRelease2026 -dname \"CN=Vybix Dev Studio, OU=Development, O=Vybix Creations, L=Unknown, ST=Unknown, C=IN\")",
+      "Bash(flutter build:*)",
+      "Bash(keytool -list -v -keystore \"D:\\\\Vybix\\\\money Management\\\\android\\\\app\\\\release-keystore.jks\" -alias release -storepass VybixRelease2026)",
+      "Bash(dart run:*)",
+      "Bash(curl -s -H \"X-API-Key: VBX_F1N_2026_s3cR3t_K3y_X9m2Q\" \"https://bisque-raven-506993.hostingersite.com/backup.php\")",
+      "Bash(curl -s -H \"X-API-Key: VBX_F1N_2026_s3cR3t_K3y_X9m2Q\" \"https://bisque-raven-506993.hostingersite.com/restore.php?email=test@gmail.com\")",
+      "Bash(curl -s -H \"X-API-Key: VBX_F1N_2026_s3cR3t_K3y_X9m2Q\" \"https://bisque-raven-506993.hostingersite.com/config.php\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://bisque-raven-506993.hostingersite.com/privacy-policy.html\")",
+      "Bash(.\\\\gradlew.bat --stop)",
+      "Bash(cmd /c \"cd /d D:\\\\Vybix\\\\money Management\\\\android && gradlew.bat --stop\")",
+      "Bash(flutter --version)",
+      "Bash(flutter clean:*)",
+      "Bash(curl -s -H \"X-API-Key: VBX_F1N_2026_s3cR3t_K3y_X9m2Q\" https://bisque-raven-506993.hostingersite.com/setup_v3.php)",
+      "Bash(dart analyze:*)",
+      "Bash(gradlew.bat --stop)",
+      "Bash(cmd /c \"gradlew.bat --stop\")",
+      "Bash(taskkill /F /IM java.exe)",
+      "Bash(python -m http.server 8765)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8765/)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //PID 22292 //F)",
+      "Bash(python -m http.server 9123)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:9123/)",
+      "Bash(curl -s http://localhost:9123/)",
+      "Bash(ls \"C:\\\\Users\\\\Vaheeb Mahmoodh\\\\mobile-shop-billing\" 2>&1 | head -50)",
+      "PowerShell(robocopy \"D:\\\\Vybix\\\\money Management\" \"C:\\\\Users\\\\Vaheeb Mahmoodh\\\\mobile-shop-billing\" /E /XD build .dart_tool /MT:8 /R:2 /W:5 /NFL /NDL; $ec = $LASTEXITCODE; \"ROBOCOPY_EXIT=$ec\"; if \\($ec -lt 8\\) { \"SUCCESS\" } else { \"FAILURE\" })"
+    ]
+  }
+}

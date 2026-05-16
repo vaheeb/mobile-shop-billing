@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#0A0B1A" />
+<meta name="color-scheme" content="dark" />
+
+<!-- Primary SEO -->
+<title>Expense Manager — Smart Personal Finance App by Vybix Dev Studio</title>
+<meta name="description" content="Expense Manager is a modern personal finance app by Vybix Dev Studio. Track income, expenses, debts, recurring bills, multi-account wallets and get deep financial analytics with secure cloud backup." />
+<meta name="keywords" content="expense manager, money manager, personal finance app, budget tracker, income expense tracker, debt tracker, recurring bills app, financial analytics, Vybix Dev Studio, Vybix, finance app India, Kerala app developer" />
+<meta name="author" content="Vybix Dev Studio" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://expense.vybix.co.in/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Expense Manager" />
+<meta property="og:title" content="Expense Manager — Smart Personal Finance App" />
+<meta property="og:description" content="Track income, expenses, debts, recurring bills and multi-account wallets. Beautiful dark-mode finance app crafted by Vybix Dev Studio." />
+<meta property="og:url" content="https://expense.vybix.co.in/" />
+<meta property="og:image" content="https://expense.vybix.co.in/assets/logo.png" />
+<meta property="og:image:width" content="1024" />
+<meta property="og:image:height" content="1024" />
+<meta property="og:locale" content="en_IN" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Expense Manager — Smart Personal Finance App" />
+<meta name="twitter:description" content="A sleek all-in-one finance app by Vybix Dev Studio." />
+<meta name="twitter:image" content="https://expense.vybix.co.in/assets/logo.png" />
+
+<!-- Icons & Manifest -->
+<link rel="icon" type="image/png" href="favicon.png" />
+<link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png" />
+<link rel="manifest" href="site.webmanifest" />
+
+<!-- JSON-LD Structured Data -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://vybix.co.in/#organization",
+      "name":"Vybix Dev Studio",
+      "url":"https://vybix.co.in",
+      "logo":"https://expense.vybix.co.in/assets/logo.png",
+      "email":"vybixcreations@gmail.com",
+      "telephone":["+91-89431-43060","+91-99468-63304"],
+      "address":{"@type":"PostalAddress","addressRegion":"Kerala","addressCountry":"IN"},
+      "sameAs":["https://vybix.co.in"]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://expense.vybix.co.in/#website",
+      "url":"https://expense.vybix.co.in/",
+      "name":"Expense Manager",
+      "publisher":{"@id":"https://vybix.co.in/#organization"},
+      "inLanguage":"en"
+    },
+    {
+      "@type":"SoftwareApplication",
+      "name":"Expense Manager",
+      "operatingSystem":"Android, iOS",
+      "applicationCategory":"FinanceApplication",
+      "description":"A modern personal finance app to track income, expenses, debts, recurring bills and multi-account wallets, with deep analytics and cloud backup.",
+      "image":"https://expense.vybix.co.in/assets/logo.png",
+      "author":{"@id":"https://vybix.co.in/#organization"},
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},
+      "aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"1"}
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Animated gradient blobs -->
+<div class="bg-blobs" aria-hidden="true">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+</div>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Expense Manager" class="brand-logo" />
+      <span class="brand-text">Expense<span class="accent"> Manager</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#features">Features</a>
+      <a href="screens.html">App Tour</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+      <a href="https://vybix.co.in" target="_blank" rel="noopener" class="nav-ext">vybix.co.in ↗</a>
+      <a href="#contact" class="btn btn-primary btn-sm nav-cta-mobile">Get a Quote</a>
+    </nav>
+    <a href="#contact" class="btn btn-primary btn-sm nav-cta-desktop">Get a Quote</a>
+    <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="top" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="pill">
+        <span class="pill-dot"></span>
+        Crafted by <strong>Vybix Dev Studio</strong>
+      </span>
+      <h1>Your money, <span class="gradient-text">beautifully managed.</span></h1>
+      <p class="lead">
+        <strong>Expense Manager</strong> is a sleek, all-in-one finance app to track income,
+        expenses, debts, recurring bills and multi-account balances — with
+        powerful analytics and secure cloud backup.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Get a Best Quote</a>
+        <a href="screens.html" class="btn btn-ghost">
+          Take the App Tour
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>10+</strong><span>Powerful Modules</span></div>
+        <div><strong>100%</strong><span>Dark-Mode Native</span></div>
+        <div><strong>Cloud</strong><span>Backup &amp; Restore</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone phone-back">
+        <img src="assets/analytics.jpeg" alt="Financial analytics screen" />
+      </div>
+      <div class="phone phone-front">
+        <img src="assets/dashboard.jpeg" alt="Dashboard screen" />
+      </div>
+      <div class="glow"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURE HIGHLIGHTS — Bento -->
+<section id="features" class="section features-section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Features</span>
+      <h2>Everything you need to <span class="gradient-text">master your finances</span></h2>
+      <p>From daily spend tracking to smart recurring bills — Expense Manager puts every rupee in focus.</p>
+    </div>
+
+    <div class="bento">
+      <!-- Dashboard (wide) -->
+      <article class="bento-card b-wide" style="--a:#4a6dff;--b:#7c5cff">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18"/><circle cx="8" cy="15" r="1.2" fill="currentColor"/></svg>
+        </div>
+        <h3>Unified Dashboard</h3>
+        <p>Live total balance, monthly income &amp; expense — all at a glance on a signature blue gradient card, exactly like your home screen.</p>
+        <div class="b-preview b-preview-balance">
+          <span>Total Balance</span>
+          <strong>₹5,532.15</strong>
+          <div class="mini-row"><div class="m-chip m-in">Income ₹60,060</div><div class="m-chip m-ex">Expense ₹54,383</div></div>
+        </div>
+      </article>
+
+      <!-- Analytics (wide) -->
+      <article class="bento-card b-wide" style="--a:#ff5478;--b:#ef4444">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-6M22 20H2"/></svg>
+        </div>
+        <h3>Financial Analytics</h3>
+        <p>Monthly &amp; yearly reports with ranked category breakdowns, visual progress bars and one-tap PDF export.</p>
+        <div class="b-preview">
+          <div class="bar-row"><span>Liability</span><div class="bar"><i style="--w:80%;--col:#4a6dff"></i></div><b>₹10,800</b></div>
+          <div class="bar-row"><span>Shopping</span><div class="bar"><i style="--w:70%;--col:#22c55e"></i></div><b>₹10,779</b></div>
+          <div class="bar-row"><span>Others</span><div class="bar"><i style="--w:55%;--col:#f59e0b"></i></div><b>₹10,228</b></div>
+        </div>
+      </article>
+
+      <!-- Income (green) -->
+      <article class="bento-card" style="--a:#22c55e;--b:#16a34a">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v14M6 12l6 6 6-6"/></svg>
+        </div>
+        <h3>Income Tracking</h3>
+        <p>Log salary, freelance, gifts &amp; investments — all categorized in seconds.</p>
+      </article>
+
+      <!-- Expense (red) -->
+      <article class="bento-card" style="--a:#ef4444;--b:#dc2626">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V6M6 12l6-6 6 6"/></svg>
+        </div>
+        <h3>Expense Log</h3>
+        <p>Food, groceries, shopping — every spend, with notes &amp; wallet tags.</p>
+      </article>
+
+      <!-- Transfer (cyan) -->
+      <article class="bento-card" style="--a:#38d6ff;--b:#0ea5e9">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>
+        </div>
+        <h3>Smart Transfers</h3>
+        <p>Move money between wallets in one tap — with no analytics double-count.</p>
+      </article>
+
+      <!-- Debts (pink/magenta like app) -->
+      <article class="bento-card" style="--a:#d946ef;--b:#ff5ca8">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11V7a4 4 0 118 0v4"/><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M12 15v3"/></svg>
+        </div>
+        <h3>Debts &amp; Loans</h3>
+        <p>Owed to Me / Owed by Me — with Mark Paid &amp; full settled history.</p>
+      </article>
+
+      <!-- Recurring (orange) -->
+      <article class="bento-card" style="--a:#f59e0b;--b:#f97316">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-3-6.7M21 4v5h-5"/></svg>
+        </div>
+        <h3>Recurring Bills</h3>
+        <p>EMIs, subscriptions &amp; salary — auto-scheduled with smart reminders.</p>
+      </article>
+
+      <!-- Wallets (blue like bank card) -->
+      <article class="bento-card" style="--a:#3b82f6;--b:#06b6d4">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 13h2"/></svg>
+        </div>
+        <h3>Multi-Wallets</h3>
+        <p>Bank, Cash &amp; custom wallets — each with its own vivid card.</p>
+      </article>
+
+      <!-- Workspaces (violet) -->
+      <article class="bento-card" style="--a:#a98bff;--b:#7c5cff">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="8" rx="1.5"/><rect x="13" y="4" width="8" height="8" rx="1.5"/><rect x="3" y="14" width="8" height="6" rx="1.5"/><rect x="13" y="14" width="8" height="6" rx="1.5"/></svg>
+        </div>
+        <h3>Workspaces</h3>
+        <p>Personal · Business · Family — cleanly separated in one app.</p>
+      </article>
+
+      <!-- Cloud (wide) -->
+      <article class="bento-card b-wide" style="--a:#0ea5e9;--b:#38d6ff">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 110-10 6 6 0 0111-1.5A4.5 4.5 0 0118 18H7z"/><path d="M12 11v5M9.5 13.5L12 11l2.5 2.5"/></svg>
+        </div>
+        <h3>Cloud Backup &amp; Restore</h3>
+        <p>Daily automatic backup with last-sync timestamp. Restore to any device in one tap — your data is always safe.</p>
+        <div class="b-preview b-preview-cloud">
+          <div class="cloud-row"><span class="dot"></span> Backup Now · Last backup 8h ago</div>
+          <div class="cloud-row"><span class="dot green"></span> Auto Backup · Every day</div>
+        </div>
+      </article>
+
+      <!-- App Lock (indigo) -->
+      <article class="bento-card" style="--a:#6366f1;--b:#4f46e5">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 118 0v3"/><circle cx="12" cy="15" r="1.2" fill="currentColor"/></svg>
+        </div>
+        <h3>App Lock</h3>
+        <p>Fingerprint, PIN or password — strict privacy.</p>
+      </article>
+
+      <!-- Dark Mode (dark gradient) -->
+      <article class="bento-card" style="--a:#1e1b4b;--b:#7c5cff">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13a9 9 0 11-10-10 7 7 0 0010 10z"/></svg>
+        </div>
+        <h3>Dark Mode</h3>
+        <p>A native dark theme — easy on eyes, day or night.</p>
+      </article>
+
+      <!-- Notifications (pink) -->
+      <article class="bento-card" style="--a:#ff5ca8;--b:#ec4899">
+        <div class="b-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9z"/><path d="M10 20a2 2 0 004 0"/></svg>
+        </div>
+        <h3>Smart Alerts</h3>
+        <p>Gentle nudges for upcoming bills &amp; balance alerts.</p>
+      </article>
+    </div>
+
+    <div class="feature-cta">
+      <a href="screens.html" class="btn btn-ghost">
+        See every feature screen-by-screen
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section team-section">
+  <div class="container">
+    <div class="studio">
+      <div class="studio-left">
+        <span class="eyebrow">The Studio</span>
+        <h2>Designed, engineered &amp; shipped by <span class="gradient-text">Vybix Dev Studio</span></h2>
+        <p>We're a small, passionate team of designers &amp; developers crafting delightful digital products — from finance apps like this one to custom web experiences for forward-thinking brands.</p>
+
+        <div class="studio-meta">
+          <div class="meta-item">
+            <span class="meta-label">Studio</span>
+            <strong>Vybix Dev Studio</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Based in</span>
+            <strong>Kerala, India</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Est.</span>
+            <strong>2024</strong>
+          </div>
+        </div>
+
+        <div class="studio-cta">
+          <a href="https://vybix.co.in" target="_blank" rel="noopener" class="btn btn-primary">
+            Visit vybix.co.in
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Work with us</a>
+        </div>
+      </div>
+
+      <aside class="studio-right" aria-hidden="true">
+        <div class="studio-orb">
+          <img src="assets/logo.png" alt="Vybix Dev Studio" />
+          <span class="orb-ring r1"></span>
+          <span class="orb-ring r2"></span>
+          <span class="orb-ring r3"></span>
+        </div>
+        <a href="https://vybix.co.in" target="_blank" rel="noopener" class="studio-domain">
+          <span class="sd-dot"></span>
+          <span class="sd-text">vybix.co.in</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H9M17 7v8"/></svg>
+        </a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CTA -->
+<section id="contact" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Contact</span>
+      <h2>Connect with us for a best quote</h2>
+      <p>Have a project in mind, or want a custom edition of Expense Manager for your business? Let's talk.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a class="contact-card" href="https://wa.me/918943143060?text=Hi%20Vybix%20Dev%20Studio%2C%20I%27d%20like%20a%20quote%20for%20Expense%20Manager" target="_blank" rel="noopener">
+        <div class="cicon wa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.9 11.9 0 0012.04 0C5.5 0 .17 5.33.17 11.87c0 2.09.55 4.13 1.6 5.93L0 24l6.33-1.66a11.86 11.86 0 005.7 1.45h.01c6.54 0 11.87-5.33 11.87-11.87 0-3.17-1.24-6.15-3.39-8.44zM12.04 21.8h-.01a9.88 9.88 0 01-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.88 9.88 0 01-1.51-5.29c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.82 9.82 0 012.9 7c-.01 5.47-4.45 9.93-9.9 9.93zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17-.35.22-.65.07c-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37s-1.05 1.02-1.05 2.5 1.07 2.9 1.22 3.1c.15.2 2.1 3.22 5.1 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+        </div>
+        <h3>WhatsApp</h3>
+        <p>+91 89431 43060</p>
+        <span class="cbtn">Chat now →</span>
+      </a>
+
+      <a class="contact-card" href="mailto:vybixcreations@gmail.com?subject=Vybix%20Money%20Manager%20Quote">
+        <div class="cicon em">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </div>
+        <h3>Email</h3>
+        <p>vybixcreations@gmail.com</p>
+        <span class="cbtn">Send email →</span>
+      </a>
+
+      <a class="contact-card" href="tel:+918943143060">
+        <div class="cicon ph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        </div>
+        <h3>Call</h3>
+        <p>+91 89431 43060</p>
+        <span class="cbtn">Tap to call →</span>
+      </a>
+
+      <a class="contact-card" href="tel:+919946863304">
+        <div class="cicon ph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+        </div>
+        <h3>Call</h3>
+        <p>+91 99468 63304</p>
+        <span class="cbtn">Tap to call →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="foot-brand">
+      <img src="assets/logo.png" alt="Expense Manager" class="brand-logo" />
+      <div>
+        <strong>Expense Manager</strong>
+        <small>© <span id="year"></span> Vybix Dev Studio. All rights reserved.</small>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="#features">Features</a>
+      <a href="screens.html">App Tour</a>
+      <a href="#contact">Contact</a>
+      <a href="https://vybix.co.in" target="_blank" rel="noopener">vybix.co.in ↗</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="fab-whatsapp" href="https://wa.me/918943143060?text=Hi%20Vybix%20Dev%20Studio%21" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0012.04 0C5.5 0 .17 5.33.17 11.87c0 2.09.55 4.13 1.6 5.93L0 24l6.33-1.66a11.86 11.86 0 005.7 1.45h.01c6.54 0 11.87-5.33 11.87-11.87 0-3.17-1.24-6.15-3.39-8.44zM17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17-.35.22-.65.07c-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37s-1.05 1.02-1.05 2.5 1.07 2.9 1.22 3.1c.15.2 2.1 3.22 5.1 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/></svg>
+  <span>Chat on WhatsApp</span>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile menu toggle
+  const burger = document.getElementById('navBurger');
+  const links = document.getElementById('navLinks');
+  if (burger && links) {
+    burger.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      burger.classList.toggle('active', open);
+      burger.setAttribute('aria-expanded', open);
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open');
+      burger.classList.remove('active');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }));
+  }
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.bento-card, .contact-card, .studio').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

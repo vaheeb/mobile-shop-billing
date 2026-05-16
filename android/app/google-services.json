@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "897404015552",
+    "project_id": "expense-manager-7905b",
+    "storage_bucket": "expense-manager-7905b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897404015552:android:921fcd37216cc42a1b2e25",
+        "android_client_info": {
+          "package_name": "com.vybix.money_management"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "897404015552-1irip8kke4399jujtfu6jsus0jkm5itu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vybix.money_management",
+            "certificate_hash": "0f827b9ab9e11cfb21741fc38f6172fdbf1c52a0"
+          }
+        },
+        {
+          "client_id": "897404015552-2s41d5mdojdhrbh8ks57eg63je7rpl6d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vybix.money_management",
+            "certificate_hash": "75289bdcb3219b4d4acaa29944b8494aee2e2925"
+          }
+        },
+        {
+          "client_id": "897404015552-4ekg52qklps0hkicntu05pgu46t4123b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vybix.money_management",
+            "certificate_hash": "ecaa3834428f8b0cb1e99483602cdfefd92fc40f"
+          }
+        },
+        {
+          "client_id": "897404015552-oaeh0gplilitiph77m79fcekt49n8h0c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv1abtkSMofoKa7Ou9yTcCGJwTZuhp_wI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "897404015552-oaeh0gplilitiph77m79fcekt49n8h0c.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
